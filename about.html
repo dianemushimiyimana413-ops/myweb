@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - ExploreRwanda</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #00adb5;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 10px 0;
+    }
+
+    nav ul li {
+      display: inline;
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      border-bottom: 2px solid white;
+    }
+
+    .banner {
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .banner h1 {
+      font-size: 45px;
+      text-shadow: 2px 2px 5px #000;
+    }
+
+    .banner p {
+      font-size: 18px;
+      margin-top: 10px;
+      text-shadow: 1px 1px 4px #000;
+    }
+
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #00adb5;
+      margin-bottom: 20px;
+    }
+
+    .about-text {
+      max-width: 800px;
+      margin: 0 auto 40px;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .team-member {
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+      padding-bottom: 20px;
+    }
+
+    .team-member:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    }
+
+    .team-member img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .team-member:hover img {
+      transform: scale(1.05);
+    }
+
+    .team-member h3 {
+      color: #00adb5;
+      margin: 15px 0 5px;
+    }
+
+    .team-member p {
+      font-size: 14px;
+      color: #555;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      section {
+        padding: 40px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ExploreRwanda</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="banner">
+    <h1>About Us</h1>
+    <p>Learn more about our team and mission to explore Rwanda.</p>
+  </div>
+
+  <section>
+    <h2>Who We Are</h2>
+    <p class="about-text">
+      ExploreRwanda is dedicated to showcasing the beauty, culture, and wildlife of Rwanda. Our mission is to provide travelers with unforgettable experiences while promoting sustainable tourism. We believe in connecting people with nature, history, and local communities.
+    </p>
+
+    <h2>Meet Our Team</h2>
+    <div class="team-grid">
+      <div class="team-member">
+        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=400&q=80" alt="Jean Claude">
+        <h3>Jean Claude</h3>
+        <p>Tour Guide – Expert in gorilla trekking and Rwandan history.</p>
+      </div>
+
+      <div class="team-member">
+        <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=400&q=80" alt="Diane Uwase">
+        <h3>Diane Uwase</h3>
+        <p>Travel Coordinator – Passionate about eco-tourism and guest experiences.</p>
+      </div>
+
+      <div class="team-member">
+        <img src="https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=400&q=80" alt="Migabo David">
+        <h3>Migabo David</h3>
+        <p>Photographer – Captures the soul of Rwanda through his lens.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ExploreRwanda. All rights reserved.</p>
+  </footer>
+</body>
+</html>
